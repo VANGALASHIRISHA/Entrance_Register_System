@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Entrance Register System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Entrance Register System</h1>
+</header>
+
+<section class="container">
+
+  <!-- FORM -->
+  <div class="card">
+
+    <h2 class="hello">New Entry</h2>
+    
+<div class="input-row">
+    <input  type="text" id="nameInput" placeholder="Full Name">
+
+    <input type="text" id="phoneInput" placeholder="Phone Number (10 digits)" maxlength="10">
+    </div>
+
+    <div class="label-row">
+    <input type="text" id="aadharInput" placeholder="Aadhaar (12 digits)" maxlength="12">
+
+    <!-- REASON -->
+    <select id="reasonInput">
+      <option value="">Select Reason</option>
+        <option value="Interview">Interview</option>
+        <option value="Delivery">Delivery</option>
+        <option value="Meeting">Meeting</option>
+        <option value="Software Service">Software Service</option>
+        <option value="Office Visit">Office Visit</option>
+        <option value="Maintenance">Maintenance</option>
+        <option value="Emergency Work">Emergency Work</option>
+    </select>
+    </div>
+
+    <button onclick="handleCheckin()">Check In</button>
+
+    <p id="msg"></p>
+
+  </div>
+
+  <!-- TABLE -->
+  <div class="card">
+
+    <h2 class="hello">Entries</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Aadhaar</th>
+          <th>Reason</th>
+          <th>Check In</th>
+          <th>Check Out</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="tableBody"></tbody>
+    </table>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
